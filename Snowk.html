@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<!-- saved from url=(0026)http://127.0.0.1:8765/#top -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snowk — тихий снег на рабочем столе</title>
+<meta name="description" content="Snowk — маленькая программа для Windows, которая кладёт живой снегопад поверх рабочего стола. Не мешает работе. 1 € навсегда.">
+<meta name="theme-color" content="#04060a">
+<meta property="og:title" content="Snowk — тихий снег на рабочем столе">
+<meta property="og:description" content="Живой снегопад поверх Windows. Тихий, лёгкий, навсегда за 1 €.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%23070b12'/%3E%3Cg%20stroke='%23bcd9ff'%20stroke-width='3'%20stroke-linecap='round'%3E%3Cpath%20d='M32%2014v36M17%2023l30%2018M47%2023L17%2041'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Snowk_files/css2" rel="stylesheet">
+<link rel="stylesheet" href="./Snowk_files/styles.css">
+</head>
+<body id="top">
+
+<canvas id="pageSnow" class="page-snow" aria-hidden="true" width="2538" height="1308"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<a class="skip" href="http://127.0.0.1:8765/#main">Перейти к содержанию</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="http://127.0.0.1:8765/#top" aria-label="Snowk, на главную">
+      snowk<span class="brand-dot"></span>
+      <span class="brand-ver">1.0</span>
+    </a>
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="http://127.0.0.1:8765/#demo">Демо</a>
+      <a href="http://127.0.0.1:8765/#features">Возможности</a>
+      <a href="http://127.0.0.1:8765/#price">Цена</a>
+      <a href="http://127.0.0.1:8765/#faq">Вопросы</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="https://t.me/snowk" target="_blank" rel="noopener">
+      Купить за 1&nbsp;€
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow anim" style="--d:.05s">
+        <span class="pulse"></span> Snowk 1.0 · для Windows
+      </p>
+
+      <h1 class="anim" style="--d:.12s">
+        Тихий <em>снег</em><br>на рабочем столе.
+      </h1>
+
+      <p class="hero-sub anim" style="--d:.22s">
+        Маленькая программа, которая кладёт живой снегопад поверх Windows.
+        Не мешает работе, не греет ноутбук, не надоедает.
+        Один раз — и зима остаётся навсегда.
+      </p>
+
+      <div class="hero-actions anim" style="--d:.3s">
+        <a class="btn btn-primary" href="https://t.me/snowk" target="_blank" rel="noopener">
+          Купить за 1&nbsp;€
+          <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+        <a class="btn btn-ghost" href="http://127.0.0.1:8765/#demo">Посмотреть демо</a>
+      </div>
+
+      <ul class="hero-meta anim" style="--d:.4s">
+        <li>Windows 10 · 11</li>
+        <li>1 € навсегда</li>
+        <li>30 секунд до первого снега</li>
+      </ul>
+    </div>
+
+    <a class="scroll-hint" href="http://127.0.0.1:8765/#demo" aria-label="Прокрутить к демо">
+      <span>Листай вниз</span>
+      <span class="scroll-line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <section class="section" id="demo">
+    <div class="wrap">
+      <div class="sec-head reveal in">
+        <span class="label">01 — демо</span>
+        <h2>Проверь, как это выглядит.</h2>
+        <p>Не видео и не скриншот — настоящий снегопад, который сейчас идёт у тебя в браузере. Подвигай ползунок и смени погоду.</p>
+      </div>
+
+      <div class="demo-shell reveal in">
+        <div class="demo-stage" id="stage" style="--px: 0.00px; --py: 0.00px;">
+          <div class="wallpaper" aria-hidden="true"></div>
+          <div class="aurora" aria-hidden="true"></div>
+
+          <svg class="peaks" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <lineargradient id="peakBack" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#33456b"></stop>
+                <stop offset="1" stop-color="#0b1220"></stop>
+              </lineargradient>
+              <lineargradient id="peakFront" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1a2740"></stop>
+                <stop offset="1" stop-color="#070c15"></stop>
+              </lineargradient>
+            </defs>
+            <path d="M0 420V304l86-46 84 32 88-78 82 64 90-52 86 72 88-54 88 66 86-48 88 60 86-42 88 50 88-38 120 42v88z" fill="url(#peakBack)" opacity=".6"></path>
+            <path d="M0 420V354l96-38 86 28 92-56 88 62 84-38 94 64 88-48 86 56 84-42 92 60 88-44 82 48 92-36 96 44v112z" fill="url(#peakFront)"></path>
+            <path d="M0 354l96-38 86 28 92-56 88 62 84-38 94 64 88-48 86 56 84-42 92 60 88-44 82 48 92-36 96 44" fill="none" stroke="rgba(188,217,255,.16)" stroke-width="1.4"></path>
+            <path d="M0 304l86-46 84 32 88-78 82 64 90-52 86 72 88-54 88 66 86-48 88 60 86-42 88 50 88-38 120 42" fill="none" stroke="rgba(188,217,255,.08)" stroke-width="1.2"></path>
+          </svg>
+
+          <canvas id="demoSnow" class="demo-snow" aria-hidden="true" width="1684" height="947"></canvas>
+
+          <div class="live-chip" aria-hidden="true"><span class="pulse"></span>live</div>
+
+          <div class="desktop-clock" aria-hidden="true">
+            <span class="time" id="clock">18:26</span>
+            <span class="date" id="date">вт, 1 дек</span>
+          </div>
+
+          <div class="dock" aria-hidden="true">
+            <span class="dock-item" style="--a:#9dc0ff;--b:#3f63c7"></span>
+            <span class="dock-item" style="--a:#d7e6ff;--b:#6f86b8"></span>
+            <span class="dock-item" style="--a:#7fe3d0;--b:#227f78"></span>
+            <span class="dock-item" style="--a:#ffc9a8;--b:#b0573a"></span>
+            <span class="dock-item" style="--a:#c9b6ff;--b:#5c3fb0"></span>
+            <span class="dock-item" style="--a:#e8eefc;--b:#7b8aa8"></span>
+          </div>
+
+          <p class="stage-caption">твой рабочий стол, примерно</p>
+        </div>
+
+        <div class="demo-controls">
+          <label class="ctrl" for="density">
+            <span class="ctrl-label">Снегопад <output id="out" for="density">100%</output></span>
+            <input id="density" class="range" type="range" min="0" max="100" value="60" step="1" style="--pct: 100%;">
+          </label>
+
+          <div class="ctrl ctrl-seg">
+            <span class="ctrl-label">Погода</span>
+            <div class="seg" role="group" aria-label="Погода">
+              <button type="button" data-speed="0.55" data-wind="0" aria-pressed="false">Тихо</button>
+              <button type="button" data-speed="1" data-wind="7" class="is-active" aria-pressed="true">Обычно</button>
+              <button type="button" data-speed="1.8" data-wind="26" aria-pressed="false">Метель</button>
+            </div>
+          </div>
+
+          <a class="btn btn-primary btn-sm controls-buy" href="https://t.me/snowk" target="_blank" rel="noopener">
+            Забрать за 1&nbsp;€
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal in">
+        <span class="label">02 — возможности</span>
+        <h2>Всё, что нужно.<br>И ничего лишнего.</h2>
+      </div>
+
+      <div class="features">
+        <article class="feature reveal in">
+          <span class="num">01</span>
+          <h3>Живой снег</h3>
+          <p>Настоящие частицы с ветром, глубиной и параллаксом — а не зацикленная картинка. Каждый снегопад уникален.</p>
+        </article>
+
+        <article class="feature reveal in" style="--d:.06s">
+          <span class="num">02</span>
+          <h3>Под твой стол</h3>
+          <p>Плотность, скорость, размер хлопьев и холодные палитры. Настраивается за пару минут и запоминается.</p>
+        </article>
+
+        <article class="feature reveal in" style="--d:.12s">
+          <span class="num">03</span>
+          <h3>Поверх всего</h3>
+          <p>Снег идёт над окнами и рабочим столом, но не перехватывает клики. Пауза — одним щелчком в трее.</p>
+        </article>
+
+        <article class="feature reveal in" style="--d:.18s">
+          <span class="num">04</span>
+          <h3>Почти невидимка</h3>
+          <p>Лёгкий по нагрузке, стартует вместе с системой и молча ждёт зимы. Никаких аккаунтов и уведомлений.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="price">
+    <div class="wrap price-grid">
+      <div class="price-copy reveal in">
+        <span class="label">03 — цена</span>
+        <h2>Одна цена.<br>Без подписок.</h2>
+        <p>Платишь один раз — пользуешься, пока живёт твой компьютер. Никаких продлений, аккаунтов и «премиум-снега».</p>
+        <p class="tiny">Оплата и файл — в Telegram <a href="https://t.me/snowk" target="_blank" rel="noopener">@snowk</a>. Отвечаю лично.</p>
+      </div>
+
+      <div class="price-card reveal in">
+        <span class="card-glow" aria-hidden="true"></span>
+
+        <div class="card-top">
+          <span class="mono">Snowk · Windows</span>
+          <span class="badge">навсегда</span>
+        </div>
+
+        <div class="price">
+          <span class="amount">1&nbsp;€</span>
+          <span class="per">единоразово</span>
+        </div>
+
+        <ul class="perks">
+          <li><span class="check" aria-hidden="true"></span> Все будущие обновления</li>
+          <li><span class="check" aria-hidden="true"></span> Снег поверх всех окон</li>
+          <li><span class="check" aria-hidden="true"></span> Палитры, плотность, скорость</li>
+          <li><span class="check" aria-hidden="true"></span> Поддержка в Telegram</li>
+        </ul>
+
+        <a class="btn btn-primary btn-block" href="https://t.me/snowk" target="_blank" rel="noopener">
+          Купить за 1&nbsp;€
+          <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+        <p class="card-foot">Обычно отвечаю в течение часа.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal in">
+        <span class="label">04 — вопросы</span>
+        <h2>Коротко о главном.</h2>
+      </div>
+
+      <div class="faq reveal in">
+        <details open="">
+          <summary>Что нужно, чтобы запустить Snowk?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Windows 10 или 11. Распаковываешь архив, запускаешь Snowk — снег появляется сразу. Установка не нужна, права администратора тоже.</p></div>
+        </details>
+
+        <details open="">
+          <summary>Снег будет мешать работать?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Нет. Снег рисуется поверх окон, но не ловит клики — мышь проходит сквозь него. Если хочется тишины, поставь паузу из иконки в трее.</p></div>
+        </details>
+
+        <details open="">
+          <summary>Как оплатить?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Напиши <a href="https://t.me/snowk" target="_blank" rel="noopener">@snowk</a> в Telegram. Пришлю реквизиты — карта или крипта, на выбор. После оплаты отправлю файл и помогу с настройкой.</p></div>
+        </details>
+
+        <details open="">
+          <summary>Обновления правда бесплатные?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Да. 1 € — это навсегда, вместе со всеми будущими версиями и новыми палитрами. Доплат не будет.</p></div>
+        </details>
+
+        <details open="">
+          <summary>А если не понравится?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Напиши в течение 24 часов после покупки — верну деньги без вопросов. Снег должен радовать, а не расстраивать.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="wrap cta-inner reveal in">
+      <span class="label center">05 — снег</span>
+      <h2>Пусть идёт снег.</h2>
+      <p>1 € и две минуты — и зима уже на твоём рабочем столе.</p>
+      <a class="btn btn-primary btn-lg" href="https://t.me/snowk" target="_blank" rel="noopener">
+        Написать в Telegram
+        <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </a>
+      <p class="mono dim cta-handle">@snowk</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand" href="http://127.0.0.1:8765/#top">snowk<span class="brand-dot"></span></a>
+      <nav class="footer-links" aria-label="Ссылки в подвале">
+        <a href="http://127.0.0.1:8765/#demo">Демо</a>
+        <a href="http://127.0.0.1:8765/#price">Цена</a>
+        <a href="https://t.me/snowk" target="_blank" rel="noopener">Telegram</a>
+      </nav>
+      <a class="to-top" href="http://127.0.0.1:8765/#top">Наверх ↑</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Snowk</span>
+      <span>Сделано зимой</span>
+    </div>
+
+    <div class="footer-mark" aria-hidden="true">snowk</div>
+  </div>
+</footer>
+
+<script src="./Snowk_files/app.js.Без названия" defer=""></script>
+
+
+</body></html>
